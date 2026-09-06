@@ -36,6 +36,9 @@ The selected workflow must be an API-format JSON node map. Custom-node
 workflows work only when every referenced node and input is available on the
 configured ComfyUI instance.
 
+Once the plug-in is installed and configured, see [[Using]] for the standard
+generation and AI Eraser workflows.
+
 ## First troubleshooting checks
 
 - Confirm ComfyUI is reachable from the same machine running GIMP.

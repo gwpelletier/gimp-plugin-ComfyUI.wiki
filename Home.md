@@ -6,6 +6,7 @@ server, then returns generated results to GIMP or an export directory.
 ## Start here
 
 - [[Getting Started|Getting-Started]]: install the plug-in and configure ComfyUI.
+- [[Using]]: generate images, use the AI Eraser, and choose output modes.
 - [[Architecture]]: understand the GIMP, workflow, and client boundaries.
 - [[Development]]: run unit, integration, and packaging checks.
 - [[Release and Branching|Release-and-Branching]]: follow the contribution and release workflow.
